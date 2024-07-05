@@ -61,7 +61,7 @@
 				
 				<option value="file2">github.com/a-h/templ/cmd/templ/fmtcmd/main.go (83.9%)</option>
 				
-				<option value="file3">github.com/a-h/templ/cmd/templ/generatecmd/cmd.go (76.9%)</option>
+				<option value="file3">github.com/a-h/templ/cmd/templ/generatecmd/cmd.go (76.4%)</option>
 				
 				<option value="file4">github.com/a-h/templ/cmd/templ/generatecmd/eventhandler.go (64.1%)</option>
 				
@@ -826,7 +826,7 @@ func (cmd Generate) Run(ctx context.Context) (err error) <span class="cov8" titl
                                         updates++
                                 }</span>
                                 // Reset timer.
-                                <span class="cov8" title="1">if !timeout.Stop() </span><span class="cov8" title="1">{
+                                <span class="cov8" title="1">if !timeout.Stop() </span><span class="cov0" title="0">{
                                         &lt;-timeout.C
                                 }</span>
                                 <span class="cov8" title="1">timeout.Reset(time.Millisecond * 100)</span>
