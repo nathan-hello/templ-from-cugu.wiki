@@ -61,7 +61,7 @@
 				
 				<option value="file2">github.com/a-h/templ/cmd/templ/fmtcmd/main.go (83.9%)</option>
 				
-				<option value="file3">github.com/a-h/templ/cmd/templ/generatecmd/cmd.go (76.4%)</option>
+				<option value="file3">github.com/a-h/templ/cmd/templ/generatecmd/cmd.go (76.9%)</option>
 				
 				<option value="file4">github.com/a-h/templ/cmd/templ/generatecmd/eventhandler.go (64.1%)</option>
 				
@@ -77,7 +77,7 @@
 				
 				<option value="file10">github.com/a-h/templ/cmd/templ/generatecmd/sse/server.go (88.2%)</option>
 				
-				<option value="file11">github.com/a-h/templ/cmd/templ/generatecmd/watcher/watch.go (81.5%)</option>
+				<option value="file11">github.com/a-h/templ/cmd/templ/generatecmd/watcher/watch.go (83.1%)</option>
 				
 				<option value="file12">github.com/a-h/templ/cmd/templ/lspcmd/httpdebug/handler.go (0.0%)</option>
 				
@@ -826,7 +826,7 @@ func (cmd Generate) Run(ctx context.Context) (err error) <span class="cov8" titl
                                         updates++
                                 }</span>
                                 // Reset timer.
-                                <span class="cov8" title="1">if !timeout.Stop() </span><span class="cov0" title="0">{
+                                <span class="cov8" title="1">if !timeout.Stop() </span><span class="cov8" title="1">{
                                         &lt;-timeout.C
                                 }</span>
                                 <span class="cov8" title="1">timeout.Reset(time.Millisecond * 100)</span>
@@ -1927,7 +1927,7 @@ func (w *RecursiveWatcher) loop() <span class="cov8" title="1">{
                 case &lt;-w.ctx.Done():<span class="cov8" title="1">
                         return</span>
                 case event, ok := &lt;-w.w.Events:<span class="cov8" title="1">
-                        if !ok </span><span class="cov0" title="0">{
+                        if !ok </span><span class="cov8" title="1">{
                                 return
                         }</span>
                         <span class="cov8" title="1">if event.Has(fsnotify.Create) </span><span class="cov8" title="1">{
